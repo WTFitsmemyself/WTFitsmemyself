@@ -1,9 +1,9 @@
 # Hi 👋, I'm Hossein Nouri
 
-**Lead Product Designer @ Melico** • **AI/ML Engineer** • **Python Developer** • **Open Source Contributor**
+**Lead Product Designer @ Melico** • **Full-Stack Developer** • **AI/ML Engineer** • **Python Developer** • **Open Source Contributor**
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&color=00D4AA&width=500&lines=Building+AI-powered+products;Python+%7C+ML+%7C+Product+Design;Open+Source+Contributor;Bitcoin+Core+Contributor;Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&color=00D4AA&width=500&lines=Building+AI-powered+products;Full-Stack+Developer;Python+%7C+ML+%7C+Product+Design;Open+Source+Contributor;Bitcoin+Core+Contributor;Lifelong+Learner" alt="Typing SVG" />
 </p>
 
 ---
@@ -13,6 +13,7 @@
 | | |
 |---|---|
 | **🎯 Current Focus** | Lead Product Designer at **Melico** — crafting AI-powered user experiences in Insurance sector |
+| **🌐 Full-Stack** | Build end to end — UI, APIs, data and deploy. Comfortable on either side of the stack |
 | **🧠 Learning** | Advanced NLP, LLMs, MLOps, and scalable ML systems |
 | **🤝 Open to** | Collaborations on AI/ML projects, Python tooling, Product Design systems |
 | **📫 Reach Me** | [itshosyn@gmail.com](mailto:itshosyn@gmail.com) • [LinkedIn](https://linkedin.com/in/itshosyn) • [Portfolio](https://itshosyn.com) |
@@ -60,6 +61,11 @@
 ![MQL4](https://img.shields.io/badge/MQL4-Trading-00D4AA?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🌐 Full-Stack
+![Full-Stack](https://img.shields.io/badge/Full--Stack-End_to_End-00D4AA?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### 🗄️ Databases & APIs
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -143,6 +149,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 - 🟢 **Recent Open Source** — 26 PRs authored: **11 merged**, **4 open**, 11 closed (counted 2026-11-29)
 - 🦀 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
 - 🧩 **Four languages upstream** — Rust (`sui`), Go (`arcane`), TypeScript (`glassbeetle`), Python (`headroom`, `Codewhale`)
+- 🌐 **Full-Stack** — Ship the whole thing, not one slice: UI, APIs, data layer and deploy
 - 🥇 **Bitcoin Core** — 5 PRs opened toward it so far, none merged yet. Still trying.
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
