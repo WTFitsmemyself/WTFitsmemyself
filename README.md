@@ -38,7 +38,7 @@
 
 ---
 
-## 🛠️ Tech Stack — *Derived from My 12 Repositories*
+## 🛠️ Tech Stack — *Derived from My 27 Repositories*
 
 ### 🧠 AI / ML / Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -53,6 +53,9 @@
 ### 💻 Languages & Core
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![MQL4](https://img.shields.io/badge/MQL4-Trading-00D4AA?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -79,37 +82,54 @@
 
 ---
 
-## 📦 Featured Projects — *From My 12 Repositories*
+## 📦 Recent Projects — Open Source
 
-### 🏆 **AI & Machine Learning**
+Where the last few months actually went. Every row is a real PR you can open and check.
+
+| Project | What I fixed | PR | Status |
+|---------|--------------|----|--------|
+| [**MystenLabs/sui**](https://github.com/MystenLabs/sui) ★ 7.8k | Move compiler ICE — a `break` in a `while` condition wasn't counted as a break of the enclosing loop, which left an empty CFG block and panicked the compiler | [#28788](https://github.com/MystenLabs/sui/pull/28788) | 🟢 open |
+| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 81k | Let tiktoken encodings load from the local cache under `HEADROOM_OFFLINE`, so it works air-gapped | [#5044](https://github.com/headroomlabs-ai/headroom/pull/5044) · [#4999](https://github.com/headroomlabs-ai/headroom/pull/4999) | 🟢 open |
+| [**getarcaneapp/arcane**](https://github.com/getarcaneapp/arcane) ★ 10.7k | An invalid proxy action answered 403 instead of 400, hiding client mistakes as auth failures | [#5050](https://github.com/getarcaneapp/arcane/pull/5050) | ✅ merged |
+| [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) ★ 41k | The execution policy didn't treat `find -delete` as destructive | [#7496](https://github.com/codewhale-hq/Codewhale/pull/7496) | ✅ merged |
+| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
+| [**Open-Glassbeetle/glassbeetle**](https://github.com/Open-Glassbeetle/glassbeetle) ★ 4 | Backup archives were left behind in the target directory on reset | [#416](https://github.com/Open-Glassbeetle/glassbeetle/pull/416) | ✅ merged |
+| [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) ★ 2.8k | Added GitLab CI for the offline checks and the Android testers | [#37](https://github.com/pierridotite/mobile-agent-testers/pull/37) | ✅ merged |
+| [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) ★ 28k | The `exploit-completion` marker check could never report a landing | [#256](https://github.com/elementalsouls/Claude-BugHunter/pull/256) | ⚪ closed |
+
+Also chipping at [**bitcoin/bitcoin**](https://github.com/bitcoin/bitcoin) — 5 PRs opened, none taken yet. Long game.
+
+---
+
+## 📈 Impact
+
+Counted from the GitHub API on 2026-11-29. Not rounded up.
+
+| Metric | |
+|--------|---|
+| **26** pull requests authored | 11 merged · 4 open · 11 closed |
+| **6** merged into other people's projects | arcane · Codewhale · glassbeetle · mobile-agent-testers · MHDDoS · web-practice |
+| **4** open upstream right now | `sui` · `headroom` ×2 · `mini-swe-agent` |
+| Languages I ship fixes in upstream | **Rust** (Move compiler) · **Go** (arcane) · **TypeScript** · **Python** |
+
+The repos those PRs landed in run from a 4-star local-first agent platform up to **headroom (★ 81k)**.
+
+---
+
+## 🧪 My Own Repositories
+
+Things I build for myself — AI/ML experiments, Python tooling, and a few odd ones.
+
 | Project | Description | Tech | Stars |
 |---------|-------------|------|-------|
 | [**AI_Training**](https://github.com/WTFitsmemyself/AI_Training) | Jupyter-based AI/NLP experimentation lab — data visualization, preprocessing, model training workflows | `Python` `Jupyter` `TensorFlow` `NLP` `ML` `DL` | ⭐ 0 |
 | [**Cryptography_Money**](https://github.com/WTFitsmemyself/Cryptography_Money) | Cryptographic implementations for financial applications — encryption, hashing, secure transactions | `Python` `Cryptography` `Security` | ⭐ 0 |
-
-### 🐍 **Python Ecosystem & Tooling**
-| Project | Description | Tech | Stars |
-|---------|-------------|------|-------|
 | [**100DaysPython.py**](https://github.com/WTFitsmemyself/100DaysPython.py) | 100-day Python mastery challenge — daily scripts covering core concepts, data handling, web scraping | `Python` `Automation` `Web Scraping` `Data` | ⭐ 0 |
 | [**100Tools**](https://github.com/WTFitsmemyself/100Tools) | 100+ Python utilities — automation, data analysis, text processing, math functions toolkit | `Python` `Shell` `Automation` `CLI` | ⭐ 0 |
 | [**Donut-Math**](https://github.com/WTFitsmemyself/Donut-Math) | 3D rotating ASCII donut — mathematical visualization using trigonometry & projection | `C` `Python` `Math` `Graphics` | ⭐ 0 |
-
-### 🌐 **Web & Product Design**
-| Project | Description | Tech | Stars |
-|---------|-------------|------|-------|
 | [**WebPracticeAngela**](https://github.com/WTFitsmemyself/WebPracticeAngela) | Frontend practice — HTML/CSS exercises, layouts, portfolio pages | `HTML` `CSS` `Responsive Design` | ⭐ 0 |
-
-### ⚡ **Systems & Specialized**
-| Project | Description | Tech | Stars |
-|---------|-------------|------|-------|
 | [**ForexRobot**](https://github.com/WTFitsmemyself/ForexRobot) | Algorithmic Forex trading bot — strategy, risk management, market data integration | `MQL4` `Trading` `Algorithmic` | ⭐ 1 |
-| [**bitcoin**](https://github.com/WTFitsmemyself/bitcoin) | Bitcoin Core fork — contributed [Integer Conversion PR #36879](https://github.com/bitcoin/bitcoin/pull/36879) | `C++` `Bitcoin` `Consensus` | ⭐ 0 |
-
-### 🛠️ **Utilities & Scripts**
-| Project | Description | Tech | Stars |
-|---------|-------------|------|-------|
 | [**KeiroMakerVPN**](https://github.com/WTFitsmemyself/KeiroMakerVPN) | Linux VPN connection manager for KeiroMaker servers | `Shell` `VPN` `Linux` | ⭐ 0 |
-| [**MHDDoS**](https://github.com/WTFitsmemyself/MHDDoS) | Network stress testing tool — 56 methods (educational/research) | `Python` `Security` `Network` | ⭐ 0 |
 | [**TelegramBoT**](https://github.com/WTFitsmemyself/TelegramBoT) | Telegram bot for RAD Company automation | `Shell` `Telegram API` `Automation` | ⭐ 0 |
 
 ---
@@ -120,11 +140,14 @@
   <img src="https://github-profile-trophy.vercel.app/?username=wtfitsmemyself&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="Trophies" />
 </div>
 
-- 🥇 **Bitcoin Core Contributor** - Trying to make updates on my favorite project
+- 🟢 **Recent Open Source** — 26 PRs authored: **11 merged**, **4 open**, 11 closed (counted 2026-11-29)
+- 🦀 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
+- 🧩 **Four languages upstream** — Rust (`sui`), Go (`arcane`), TypeScript (`glassbeetle`), Python (`headroom`, `Codewhale`)
+- 🥇 **Bitcoin Core** — 5 PRs opened toward it so far, none merged yet. Still trying.
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
 - 🎨 **Lead Product Designer** — Shipping AI-powered products at Melico
-- 📚 **Open Source** — 12 public repositories spanning AI, Python, Systems, Design
+- 📚 **Repositories** — 11 of my own, 27 public in total (16 are forks I work out of)
 
 ---
 
@@ -150,22 +173,25 @@
 ---
 
 <details>
-<summary>📋 <strong>Full Repository Index</strong> (12 repos)</summary>
+<summary>📋 <strong>Repository Index</strong> (11 mine + 16 forks)</summary>
+
+My own repos:
 
 | # | Repository | Language | Description | Updated |
 |---|------------|----------|-------------|---------|
-| 1 | [WTFitsmemyself](https://github.com/WTFitsmemyself/WTFitsmemyself) | — | Profile README | Jul 2026 |
-| 2 | [100DaysPython.py](https://github.com/WTFitsmemyself/100DaysPython.py) | Python | 100-day Python challenge | Oct 2025 |
-| 3 | [100Tools](https://github.com/WTFitsmemyself/100Tools) | Shell | 100+ Python utilities | Sep 2025 |
-| 4 | [AI_Training](https://github.com/WTFitsmemyself/AI_Training) | Jupyter Notebook | AI/NLP experimentation | Oct 2025 |
-| 5 | [bitcoin](https://github.com/WTFitsmemyself/bitcoin) | C++ | Bitcoin Core fork | Nov 2026 |
-| 6 | [Cryptography_Money](https://github.com/WTFitsmemyself/Cryptography_Money) | Python | Crypto for finance | Oct 2025 |
-| 7 | [Donut-Math](https://github.com/WTFitsmemyself/Donut-Math) | C | 3D ASCII math viz | Sep 2025 |
-| 8 | [ForexRobot](https://github.com/WTFitsmemyself/ForexRobot) | MQL4 | Algo trading bot | Sep 2025 |
-| 9 | [KeiroMakerVPN](https://github.com/WTFitsmemyself/KeiroMakerVPN) | Shell | VPN connector | Aug 2021 |
-| 10 | [MHDDoS](https://github.com/WTFitsmemyself/MHDDoS) | Python | Network stress test | May 2026 |
-| 11 | [TelegramBoT](https://github.com/WTFitsmemyself/TelegramBoT) | Shell | Telegram automation | Dec 2021 |
-| 12 | [WebPracticeAngela](https://github.com/WTFitsmemyself/WebPracticeAngela) | HTML | Frontend practice | Sep 2025 |
+| 1 | [WTFitsmemyself](https://github.com/WTFitsmemyself/WTFitsmemyself) | — | Profile README | Nov 2026 |
+| 2 | [jarvis-fintech-ai-org](https://github.com/WTFitsmemyself/jarvis-fintech-ai-org) | — | Fintech AI org | Nov 2026 |
+| 3 | [AI_Training](https://github.com/WTFitsmemyself/AI_Training) | Jupyter Notebook | AI/NLP experimentation | Oct 2025 |
+| 4 | [Cryptography_Money](https://github.com/WTFitsmemyself/Cryptography_Money) | Python | Crypto for finance | Oct 2025 |
+| 5 | [100DaysPython.py](https://github.com/WTFitsmemyself/100DaysPython.py) | Python | 100-day Python challenge | Oct 2025 |
+| 6 | [WebPracticeAngela](https://github.com/WTFitsmemyself/WebPracticeAngela) | HTML | Frontend practice | Sep 2025 |
+| 7 | [100Tools](https://github.com/WTFitsmemyself/100Tools) | Shell | 100+ Python utilities | Sep 2025 |
+| 8 | [Donut-Math](https://github.com/WTFitsmemyself/Donut-Math) | C | 3D ASCII math viz | Sep 2025 |
+| 9 | [ForexRobot](https://github.com/WTFitsmemyself/ForexRobot) | MQL4 | Algo trading bot | Sep 2025 |
+| 10 | [TelegramBoT](https://github.com/WTFitsmemyself/TelegramBoT) | Shell | Telegram automation | Dec 2021 |
+| 11 | [KeiroMakerVPN](https://github.com/WTFitsmemyself/KeiroMakerVPN) | Shell | VPN connector | Aug 2021 |
+
+The other 16 are upstream repos I work out of — [sui](https://github.com/WTFitsmemyself/sui), [headroom](https://github.com/WTFitsmemyself/headroom), [bitcoin](https://github.com/WTFitsmemyself/bitcoin), [arcane](https://github.com/WTFitsmemyself/arcane), [Codewhale](https://github.com/WTFitsmemyself/Codewhale), [mini-swe-agent](https://github.com/WTFitsmemyself/mini-swe-agent), [glassbeetle](https://github.com/WTFitsmemyself/glassbeetle), [mobile-agent-testers](https://github.com/WTFitsmemyself/mobile-agent-testers) and friends.
 
 </details>
 
