@@ -103,8 +103,6 @@ Where the last few months actually went. Every row is a real PR you can open and
 | [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) ★ 2.8k | Added GitLab CI for the offline checks and the Android testers | [#37](https://github.com/pierridotite/mobile-agent-testers/pull/37) | ✅ merged |
 | [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) ★ 28k | The `exploit-completion` marker check could never report a landing | [#256](https://github.com/elementalsouls/Claude-BugHunter/pull/256) | ⚪ closed |
 
-Also chipping at [**bitcoin/bitcoin**](https://github.com/bitcoin/bitcoin) — 5 PRs opened, none taken yet. Long game.
-
 ---
 
 ## 📈 Impact
@@ -204,6 +202,6 @@ The other 16 are upstream repos I work out of — [sui](https://github.com/WTFit
 
 ---
 
-<div align="center">
+<!-- <div align="center">
   <sub>💡 <em>This profile is auto-updated via GitHub Actions • Last refresh: 2026</em></sub>
-</div>
+</div> -->
