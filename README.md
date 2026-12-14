@@ -3,7 +3,7 @@
 **Lead Product Designer @ Melico** • **Full-Stack Developer** • **AI/ML Engineer** • **Python Developer** • **Open Source Contributor**
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&color=00D4AA&width=500&lines=Building+AI-powered+products;Full-Stack+Developer;Python+%7C+ML+%7C+Product+Design;Open+Source+Contributor;Bitcoin+Core+Contributor;Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&color=00D4AA&width=500&lines=Building+AI-powered+products;Full-Stack+Developer;Python+%7C+ML+%7C+Product+Design;Open+Source+Contributor;Rust+%7C+Go+%7C+TypeScript+upstream;Lifelong+Learner" alt="Typing SVG" />
 </p>
 
 ---
@@ -39,7 +39,7 @@
 
 ---
 
-## 🛠️ Tech Stack — *Derived from My 27 Repositories*
+## 🛠️ Tech Stack — *Derived from My 62 Public Repositories*
 
 ### 🧠 AI / ML / Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -94,29 +94,32 @@ Where the last few months actually went. Every row is a real PR you can open and
 
 | Project | What I fixed | PR | Status |
 |---------|--------------|----|--------|
+| [**DEEIX-AI/cpui**](https://github.com/DEEIX-AI/cpui) ★ 2.1k | A long run with no break in it started the next line with a closing mark: `）`, `」`, `。` and `，` were stranded at the line start | [#478](https://github.com/DEEIX-AI/cpui/pull/478) | 🟢 open |
+| [**deterministic-machines/deslop-please**](https://github.com/deterministic-machines/deslop-please) ★ 1.9k | A source file that is not UTF-8 made the analyzer fail instead of reading it lossily | [#73](https://github.com/deterministic-machines/deslop-please/pull/73) | ✅ merged |
 | [**MystenLabs/sui**](https://github.com/MystenLabs/sui) ★ 7.8k | Move compiler ICE — a `break` in a `while` condition wasn't counted as a break of the enclosing loop, which left an empty CFG block and panicked the compiler | [#28788](https://github.com/MystenLabs/sui/pull/28788) | 🟢 open |
-| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 81k | Let tiktoken encodings load from the local cache under `HEADROOM_OFFLINE`, so it works air-gapped | [#5044](https://github.com/headroomlabs-ai/headroom/pull/5044) · [#4999](https://github.com/headroomlabs-ai/headroom/pull/4999) | 🟢 open |
+| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 82k | The SDK's `SharedContext` grew past its entry bound under concurrent updates, so the cache evicted itself while a request read it | [#5197](https://github.com/headroomlabs-ai/headroom/pull/5197) · [#4999](https://github.com/headroomlabs-ai/headroom/pull/4999) | ✅ merged · ⚪ closed |
+| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 82k | A tiktoken vocabulary was still downloaded under `HEADROOM_OFFLINE` — closed once the maintainers shipped their own guard for the same hole | [#5044](https://github.com/headroomlabs-ai/headroom/pull/5044) · [#4999](https://github.com/headroomlabs-ai/headroom/pull/4999) | ⚪ closed |
 | [**getarcaneapp/arcane**](https://github.com/getarcaneapp/arcane) ★ 10.7k | An invalid proxy action answered 403 instead of 400, hiding client mistakes as auth failures | [#5050](https://github.com/getarcaneapp/arcane/pull/5050) | ✅ merged |
 | [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) ★ 41k | The execution policy didn't treat `find -delete` as destructive | [#7496](https://github.com/codewhale-hq/Codewhale/pull/7496) | ✅ merged |
-| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
+| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10.6k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
 | [**Open-Glassbeetle/glassbeetle**](https://github.com/Open-Glassbeetle/glassbeetle) ★ 4 | Backup archives were left behind in the target directory on reset | [#416](https://github.com/Open-Glassbeetle/glassbeetle/pull/416) | ✅ merged |
-| [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) ★ 2.8k | Added GitLab CI for the offline checks and the Android testers | [#37](https://github.com/pierridotite/mobile-agent-testers/pull/37) | ✅ merged |
-| [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) ★ 28k | The `exploit-completion` marker check could never report a landing | [#256](https://github.com/elementalsouls/Claude-BugHunter/pull/256) | ⚪ closed |
+| [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) ★ 4.5k | Added GitLab CI for the offline checks and the Android testers | [#37](https://github.com/pierridotite/mobile-agent-testers/pull/37) | ✅ merged |
+| [**elementalsouls/Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter) ★ 38k | The `exploit-completion` marker check could never report a landing | [#256](https://github.com/elementalsouls/Claude-BugHunter/pull/256) | ⚪ closed |
 
 ---
 
 ## 📈 Impact
 
-Counted from the GitHub API on 2026-11-29. Not rounded up.
+Counted from the GitHub API on 2026-12-14. Not rounded up.
 
-| Metric | |
-|--------|---|
-| **26** pull requests authored | 11 merged · 4 open · 11 closed |
-| **6** merged into other people's projects | arcane · Codewhale · glassbeetle · mobile-agent-testers · MHDDoS · web-practice |
-| **4** open upstream right now | `sui` · `headroom` ×2 · `mini-swe-agent` |
-| Languages I ship fixes in upstream | **Rust** (Move compiler) · **Go** (arcane) · **TypeScript** · **Python** |
+| Metric | | |
+|--------|---|---|
+| **54** pull requests authored | 21 merged · 11 open · 22 closed |
+| **15** merged into other people's projects, across 14 repos | `arcane` · `Codewhale` · `glassbeetle` ×2 · `headroom` · `kolibri` · `matcha` · `mobile-agent-testers` · `MHDDoS` · `deslop-please` · `web-practice` · `radius` · `gortex` · `last30days-skill` · `agentic-attack-detections` |
+| **11** open upstream right now | `sui` · `mini-swe-agent` · `cpui` · `astryx` · `agav` · `clipy` · `mcpfs` · `olake-go` · `openworker` · `solana-vigil` · `ascii-naruto` |
+| Languages I ship fixes in upstream | **Rust** (`deslop-please`) · **Go** (`arcane`) · **TypeScript** (`glassbeetle`) · **Python** (`kolibri`, `headroom`) |
 
-The repos those PRs landed in run from a 4-star local-first agent platform up to **headroom (★ 81k)**.
+The repos those PRs landed in run from a 4-star local-first agent platform up to **headroom (★ 82k)**.
 
 ---
 
@@ -140,26 +143,22 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 
 ## 🏅 Achievements & Highlights
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wtfitsmemyself&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="Trophies" />
-</div>
-
-- 🟢 **Recent Open Source** — 26 PRs authored: **11 merged**, **4 open**, 11 closed (counted 2026-11-29)
+- 🟢 **Recent Open Source** — 54 PRs authored: **21 merged**, **11 open**, 22 closed (counted 2026-12-14)
 - 🦀 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
-- 🧩 **Four languages upstream** — Rust (`sui`), Go (`arcane`), TypeScript (`glassbeetle`), Python (`headroom`, `Codewhale`)
+- 🧩 **Four languages upstream** — Rust (`deslop-please`), Go (`arcane`), TypeScript (`glassbeetle`), Python (`kolibri`, `headroom`)
 - 🌐 **Full-Stack** — Ship the whole thing, not one slice: UI, APIs, data layer and deploy
 - 🥇 **Bitcoin Core** — 5 PRs opened toward it so far, none merged yet. Still trying.
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
 - 🎨 **Lead Product Designer** — Shipping AI-powered products at Melico
-- 📚 **Repositories** — 11 of my own, 27 public in total (16 are forks I work out of)
+- 📚 **Repositories** — 62 public: 24 of my own and 47 forks I work out of
 
 ---
 
 ## 📈 Contribution Timeline
 
 <div align="center">
-  <img src="https://github-contributions-api.deno.dev/api.svg?username=wtfitsmemyself&theme=tokyonight" alt="Contribution Calendar" />
+  <img src="https://ghchart.rshah.org/00D4AA/wtfitsmemyself" alt="Contribution Calendar" />
 </div>
 
 ---
