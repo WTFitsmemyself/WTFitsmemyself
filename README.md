@@ -155,14 +155,6 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 
 ---
 
-## 📈 Contribution Timeline
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/00D4AA/wtfitsmemyself" alt="Contribution Calendar" />
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
