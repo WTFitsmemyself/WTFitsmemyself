@@ -24,9 +24,9 @@
 
 ## 📊 GitHub Analytics
 
-| **113** PRs authored | **58** merged | **52** into other people's projects | **43** repos contributed to |
+| **118** PRs authored | **62** merged | **56** into other people's projects | **44** repos contributed to |
 |:--:|:--:|:--:|:--:|
-| **18** open upstream | **106** public repos | **15** of my own | **91** forks I work out of |
+| **19** open upstream | **109** public repos | **16** of my own | **93** forks I work out of |
 
 <!-- The github-readme-stats.vercel.app cards that used to sit here answer
      503 DEPLOYMENT_PAUSED, so they render as broken images. Uncomment once that
@@ -44,7 +44,7 @@
 
 ---
 
-## 🛠️ Tech Stack — *Derived from My 106 Public Repositories*
+## 🛠️ Tech Stack — *Derived from My 109 Public Repositories*
 
 ### 🧠 AI / ML / Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -100,20 +100,20 @@ Where the last few months actually went. Every row is a real PR you can open and
 | Project | What I fixed | PR | Status |
 |---------|--------------|----|--------|
 | [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) ★ 1.6k | Six private `MappedBuffer` helpers documented their failure as a `MappedFileFailure::OutOfBounds` variant that does not exist — the enum has only `Violation(MappedFileViolation)` | [#15580](https://github.com/mxsm/rocketmq-rust/pull/15580) | ✅ merged |
-| [**stigmer/stigmer**](https://github.com/stigmer/stigmer) ★ 157 | Conversations started by a routine were showing up in Recents like ones the user began | [#4045](https://github.com/stigmer/stigmer/pull/4045) | ✅ merged |
-| [**vib3withsimran/AI-Context-Companion**](https://github.com/vib3withsimran/AI-Context-Companion) ★ 17 | Saved Chat Handoffs never expired — now anything older than 365 days leaves the list on read and on save, with the 50-entry cap kept | [#39](https://github.com/vib3withsimran/AI-Context-Companion/pull/39) | ✅ merged |
+| [**stigmer/stigmer**](https://github.com/stigmer/stigmer) ★ 158 | Conversations started by a routine were showing up in Recents like ones the user began | [#4045](https://github.com/stigmer/stigmer/pull/4045) | ✅ merged |
+| [**vib3withsimran/AI-Context-Companion**](https://github.com/vib3withsimran/AI-Context-Companion) ★ 18 | Saved Chat Handoffs never expired — now anything older than 365 days leaves the list on read and on save, with the 50-entry cap kept | [#39](https://github.com/vib3withsimran/AI-Context-Companion/pull/39) | ✅ merged |
 | [**openriti-platform/website**](https://github.com/openriti-platform/website) ★ 12 | Unticking a category moved keyboard focus to search, because the empty category name `""` doubled as the "focus search" sentinel | [#1058](https://github.com/openriti-platform/website/pull/1058) | ✅ merged |
 | [**deterministic-machines/deslop-please**](https://github.com/deterministic-machines/deslop-please) ★ 2.1k | A source file that is not UTF-8 made the analyzer fail instead of reading it lossily | [#73](https://github.com/deterministic-machines/deslop-please/pull/73) | ✅ merged |
-| [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 86 | The auth layer retried a failed token refresh with no back-off; it now backs off 5s → 5m, reports one Sentry event per streak, and signs out on a 4xx | [#703](https://github.com/sandbox-technologies/radius/pull/703) | ✅ merged |
+| [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | The auth layer retried a failed token refresh with no back-off; it now backs off 5s → 5m, reports one Sentry event per streak, and signs out on a 4xx | [#703](https://github.com/sandbox-technologies/radius/pull/703) | ✅ merged |
 | [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) ★ 2.0k | A Claude read-back that started on a new line carried an empty piece into the next chunk | [#6715](https://github.com/vshulcz/deja-vu/pull/6715) | ✅ merged |
-| [**tradermonty/claude-trading-skills**](https://github.com/tradermonty/claude-trading-skills) ★ 11.2k | A new user could not tell which browser edition to start with, or the key-free path | [#1121](https://github.com/tradermonty/claude-trading-skills/pull/1121) | ✅ merged |
+| [**tradermonty/claude-trading-skills**](https://github.com/tradermonty/claude-trading-skills) ★ 11.3k | A new user could not tell which browser edition to start with, or the key-free path | [#1121](https://github.com/tradermonty/claude-trading-skills/pull/1121) | ✅ merged |
 | [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 82k | The SDK's `SharedContext` grew past its entry bound under concurrent updates, so the cache evicted itself while a request read it | [#5197](https://github.com/headroomlabs-ai/headroom/pull/5197) | ✅ merged |
 | [**getarcaneapp/arcane**](https://github.com/getarcaneapp/arcane) ★ 11.3k | An invalid proxy action answered 403 instead of 400, hiding client mistakes as auth failures | [#5050](https://github.com/getarcaneapp/arcane/pull/5050) | ✅ merged |
 | [**MystenLabs/sui**](https://github.com/MystenLabs/sui) ★ 7.8k | Move compiler ICE — a `break` in a `while` condition wasn't counted as a break of the enclosing loop, which left an empty CFG block and panicked the compiler | [#28788](https://github.com/MystenLabs/sui/pull/28788) | 🟢 open |
 | [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10.9k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
 | [**1jehuang/jcode**](https://github.com/1jehuang/jcode) ★ 24.1k | Voice input ignored the configured local dictation command and shelled out to the default one | [#2862](https://github.com/1jehuang/jcode/pull/2862) | 🟢 open |
 | [**ai-dynamo/snapshot**](https://github.com/ai-dynamo/snapshot) ★ 210 | The chart silently lowered `pageBroker.staging.sizeLimit` to fit a memory limit; it now warns in the release notes, naming the value configured and the one rendered | [#1525](https://github.com/ai-dynamo/snapshot/pull/1525) | 🟢 open |
-| [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 86 | A project whose folder was moved or deleted failed with an obscure send error instead of saying the folder is gone | [#705](https://github.com/sandbox-technologies/radius/pull/705) | 🟢 open |
+| [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | A project whose folder was moved or deleted failed with an obscure send error instead of saying the folder is gone | [#705](https://github.com/sandbox-technologies/radius/pull/705) | 🟢 open |
 | [**tradingstrategy-ai/web3-ethereum-defi**](https://github.com/tradingstrategy-ai/web3-ethereum-defi) ★ 836 | A filled GMX order reported the mark price when the indexer fell back to `orderById`, which carries no `executionPrice` | [#1904](https://github.com/tradingstrategy-ai/web3-ethereum-defi/pull/1904) | 🟢 open |
 
 ---
@@ -129,7 +129,7 @@ Counted from the GitHub API on 2026-12-26. Not rounded up.
 | **18** open upstream right now | `sui` · `mini-swe-agent` · `jcode` · `openworker` · `mcpfs` · `clipy` · `astryx` · `kimchi` · `radius` · `snapshot` · `web3-ethereum-defi` · `workload-map` · `solana-vigil` · `DockSec` · `lusor` · `deslop-please` · `olake-go` · `go-dsa` |
 | Languages I ship fixes in upstream | **Rust** (`rocketmq-rust`, `deslop-please`) · **Go** (`arcane`, `olake-go`) · **TypeScript** (`glassbeetle`, `jcode`) · **Python** (`kolibri`, `headroom`, `deja-vu`) · **Move** (`sui`) |
 
-The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 87.8k)**, **headroom (★ 82.6k)** and **claude-trading-skills (★ 11.3k)**.
+The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 88.2k)**, **headroom (★ 82.6k)** and **claude-trading-skills (★ 11.3k)**.
 
 ---
 
@@ -214,5 +214,5 @@ The other 91 are upstream repos I work out of — [sui](https://github.com/WTFit
 ---
 
 <!-- <div align="center">
-  <sub>💡 <em>This profile is auto-updated via GitHub Actions • Last refresh: 2026</em></sub>
+  <sub>💡 <em>This profile is auto-updated via GitHub Actions • Last refresh: 2026-12-28</em></sub>
 </div> -->
