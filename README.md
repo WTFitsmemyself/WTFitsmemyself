@@ -120,13 +120,13 @@ Where the last few months actually went. Every row is a real PR you can open and
 
 ## 📈 Impact
 
-Counted from the GitHub API on 2026-12-26. Not rounded up.
+Counted from the GitHub API on 2026-12-28. Not rounded up.
 
 | Metric | | |
 |--------|---|---|
-| **113** pull requests authored | 58 merged · 18 open · 37 closed |
-| **52** merged into other people's projects, across **43** repos | `radius` ×5 · `glassbeetle` ×3 · `matcha` ×2 · `deslop-please` ×2 · `mobile-agent-testers` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `Codewhale` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 29 more |
-| **18** open upstream right now | `sui` · `mini-swe-agent` · `jcode` · `openworker` · `mcpfs` · `clipy` · `astryx` · `kimchi` · `radius` · `snapshot` · `web3-ethereum-defi` · `workload-map` · `solana-vigil` · `DockSec` · `lusor` · `deslop-please` · `olake-go` · `go-dsa` |
+| **118** pull requests authored | 62 merged · 19 open · 37 closed |
+| **56** merged into other people's projects, across **44** repos | `radius` ×5 · `glassbeetle` ×3 · `DockSec` ×3 · `matcha` ×2 · `deslop-please` ×2 · `mobile-agent-testers` ×2 · `QuietFrame` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 29 more |
+| **19** open upstream right now | `sui` · `mini-swe-agent` · `jcode` · `openworker` · `mcpfs` · `clipy` · `astryx` · `kimchi` · `radius` · `snapshot` · `web3-ethereum-defi` · `workload-map` · `solana-vigil` · `lusor` · `deslop-please` · `olake-go` · `go-dsa` · `ddev` · `talent` |
 | Languages I ship fixes in upstream | **Rust** (`rocketmq-rust`, `deslop-please`) · **Go** (`arcane`, `olake-go`) · **TypeScript** (`glassbeetle`, `jcode`) · **Python** (`kolibri`, `headroom`, `deja-vu`) · **Move** (`sui`) |
 
 The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 88.2k)**, **headroom (★ 82.6k)** and **claude-trading-skills (★ 11.3k)**.
@@ -157,7 +157,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 
 ## 🏅 Achievements & Highlights
 
-- 🟢 **Recent Open Source** — 113 PRs authored: **58 merged** (52 of them into other people's projects, across 43 repos), **18 open**, 37 closed (counted 2026-12-26)
+- 🟢 **Recent Open Source** — 118 PRs authored: **62 merged** (56 of them into other people's projects, across 44 repos), **19 open**, 37 closed (counted 2026-12-28)
 - 🦀 **RocketMQ (Rust)** — Fixed docs that named a `MappedFileFailure::OutOfBounds` variant which does not exist; merged into a ★1.6k repo
 - 🧩 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
 - 🧠 **Five languages upstream** — Rust (`rocketmq-rust`, `deslop-please`), Go (`arcane`, `olake-go`), TypeScript (`glassbeetle`, `jcode`), Python (`kolibri`, `headroom`), Move (`sui`)
@@ -166,7 +166,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
 - 🎨 **Lead Product Designer** — Shipping AI-powered products at Melico
-- 📚 **Repositories** — 106 public: 15 of my own and 91 forks I work out of
+- 📚 **Repositories** — 109 public: 16 of my own and 93 forks I work out of
 
 ---
 
@@ -185,7 +185,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 ---
 
 <details>
-<summary>📋 <strong>Repository Index</strong> (15 mine + 91 forks)</summary>
+<summary>📋 <strong>Repository Index</strong> (16 mine + 93 forks)</summary>
 
 My own repos:
 
