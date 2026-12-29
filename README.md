@@ -24,9 +24,9 @@
 
 ## 📊 GitHub Analytics
 
-| **118** PRs authored | **62** merged | **56** into other people's projects | **44** repos contributed to |
+| **128** PRs authored | **72** merged | **66** into other people's projects | **48** repos contributed to |
 |:--:|:--:|:--:|:--:|
-| **19** open upstream | **109** public repos | **16** of my own | **93** forks I work out of |
+| **16** open upstream | **112** public repos | **16** of my own | **96** forks I work out of |
 
 <!-- The github-readme-stats.vercel.app cards that used to sit here answer
      503 DEPLOYMENT_PAUSED, so they render as broken images. Uncomment once that
@@ -44,7 +44,7 @@
 
 ---
 
-## 🛠️ Tech Stack — *Derived from My 109 Public Repositories*
+## 🛠️ Tech Stack — *Derived from My 112 Public Repositories*
 
 ### 🧠 AI / ML / Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -100,8 +100,8 @@ Where the last few months actually went. Every row is a real PR you can open and
 | Project | What I fixed | PR | Status |
 |---------|--------------|----|--------|
 | [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) ★ 1.6k | Six private `MappedBuffer` helpers documented their failure as a `MappedFileFailure::OutOfBounds` variant that does not exist — the enum has only `Violation(MappedFileViolation)` | [#15580](https://github.com/mxsm/rocketmq-rust/pull/15580) | ✅ merged |
-| [**stigmer/stigmer**](https://github.com/stigmer/stigmer) ★ 158 | Conversations started by a routine were showing up in Recents like ones the user began | [#4045](https://github.com/stigmer/stigmer/pull/4045) | ✅ merged |
-| [**vib3withsimran/AI-Context-Companion**](https://github.com/vib3withsimran/AI-Context-Companion) ★ 18 | Saved Chat Handoffs never expired — now anything older than 365 days leaves the list on read and on save, with the 50-entry cap kept | [#39](https://github.com/vib3withsimran/AI-Context-Companion/pull/39) | ✅ merged |
+| [**stigmer/stigmer**](https://github.com/stigmer/stigmer) ★ 161 | Conversations started by a routine were showing up in Recents like ones the user began | [#4045](https://github.com/stigmer/stigmer/pull/4045) | ✅ merged |
+| [**vib3withsimran/AI-Context-Companion**](https://github.com/vib3withsimran/AI-Context-Companion) ★ 20 | Saved Chat Handoffs never expired — now anything older than 365 days leaves the list on read and on save, with the 50-entry cap kept | [#39](https://github.com/vib3withsimran/AI-Context-Companion/pull/39) | ✅ merged |
 | [**openriti-platform/website**](https://github.com/openriti-platform/website) ★ 12 | Unticking a category moved keyboard focus to search, because the empty category name `""` doubled as the "focus search" sentinel | [#1058](https://github.com/openriti-platform/website/pull/1058) | ✅ merged |
 | [**deterministic-machines/deslop-please**](https://github.com/deterministic-machines/deslop-please) ★ 2.1k | A source file that is not UTF-8 made the analyzer fail instead of reading it lossily | [#73](https://github.com/deterministic-machines/deslop-please/pull/73) | ✅ merged |
 | [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | The auth layer retried a failed token refresh with no back-off; it now backs off 5s → 5m, reports one Sentry event per streak, and signs out on a 4xx | [#703](https://github.com/sandbox-technologies/radius/pull/703) | ✅ merged |
@@ -112,7 +112,7 @@ Where the last few months actually went. Every row is a real PR you can open and
 | [**MystenLabs/sui**](https://github.com/MystenLabs/sui) ★ 7.8k | Move compiler ICE — a `break` in a `while` condition wasn't counted as a break of the enclosing loop, which left an empty CFG block and panicked the compiler | [#28788](https://github.com/MystenLabs/sui/pull/28788) | 🟢 open |
 | [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10.9k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
 | [**1jehuang/jcode**](https://github.com/1jehuang/jcode) ★ 24.1k | Voice input ignored the configured local dictation command and shelled out to the default one | [#2862](https://github.com/1jehuang/jcode/pull/2862) | 🟢 open |
-| [**ai-dynamo/snapshot**](https://github.com/ai-dynamo/snapshot) ★ 210 | The chart silently lowered `pageBroker.staging.sizeLimit` to fit a memory limit; it now warns in the release notes, naming the value configured and the one rendered | [#1525](https://github.com/ai-dynamo/snapshot/pull/1525) | 🟢 open |
+| [**ai-dynamo/snapshot**](https://github.com/ai-dynamo/snapshot) ★ 211 | The chart silently lowered `pageBroker.staging.sizeLimit` to fit a memory limit; it now warns in the release notes, naming the value configured and the one rendered | [#1525](https://github.com/ai-dynamo/snapshot/pull/1525) | ✅ merged |
 | [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | A project whose folder was moved or deleted failed with an obscure send error instead of saying the folder is gone | [#705](https://github.com/sandbox-technologies/radius/pull/705) | 🟢 open |
 | [**tradingstrategy-ai/web3-ethereum-defi**](https://github.com/tradingstrategy-ai/web3-ethereum-defi) ★ 836 | A filled GMX order reported the mark price when the indexer fell back to `orderById`, which carries no `executionPrice` | [#1904](https://github.com/tradingstrategy-ai/web3-ethereum-defi/pull/1904) | 🟢 open |
 
@@ -120,16 +120,16 @@ Where the last few months actually went. Every row is a real PR you can open and
 
 ## 📈 Impact
 
-Counted from the GitHub API on 2026-12-28. Not rounded up.
+Counted from the GitHub API on 2026-12-29. Not rounded up.
 
 | Metric | | |
 |--------|---|---|
-| **118** pull requests authored | 62 merged · 19 open · 37 closed |
-| **56** merged into other people's projects, across **44** repos | `radius` ×5 · `glassbeetle` ×3 · `DockSec` ×3 · `matcha` ×2 · `deslop-please` ×2 · `mobile-agent-testers` ×2 · `QuietFrame` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 29 more |
-| **19** open upstream right now | `sui` · `mini-swe-agent` · `jcode` · `openworker` · `mcpfs` · `clipy` · `astryx` · `kimchi` · `radius` · `snapshot` · `web3-ethereum-defi` · `workload-map` · `solana-vigil` · `lusor` · `deslop-please` · `olake-go` · `go-dsa` · `ddev` · `talent` |
+| **128** pull requests authored | 72 merged · 16 open · 40 closed |
+| **66** merged into other people's projects, across **48** repos | `radius` ×5 · `mpl` ×5 · `DockSec` ×4 · `glassbeetle` ×3 · `mobile-agent-testers` ×2 · `deslop-please` ×2 · `matcha` ×2 · `QuietFrame` ×2 · `carveout` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 30 more |
+| **16** open upstream right now | `astryx` · `clipy` · `ddev` · `deslop-please` · `go-dsa` · `jcode` · `kimchi` · `mcpfs` · `mini-swe-agent` · `olake-go` · `openworker` · `radius` · `solana-vigil` · `sui` · `talent` · `web3-ethereum-defi` |
 | Languages I ship fixes in upstream | **Rust** (`rocketmq-rust`, `deslop-please`) · **Go** (`arcane`, `olake-go`) · **TypeScript** (`glassbeetle`, `jcode`) · **Python** (`kolibri`, `headroom`, `deja-vu`) · **Move** (`sui`) |
 
-The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 88.2k)**, **headroom (★ 82.6k)** and **claude-trading-skills (★ 11.3k)**.
+The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 88.7k)**, **headroom (★ 82.7k)** and **claude-trading-skills (★ 11.4k)**.
 
 ---
 
@@ -157,7 +157,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 
 ## 🏅 Achievements & Highlights
 
-- 🟢 **Recent Open Source** — 118 PRs authored: **62 merged** (56 of them into other people's projects, across 44 repos), **19 open**, 37 closed (counted 2026-12-28)
+- 🟢 **Recent Open Source** — 128 PRs authored: **72 merged** (66 of them into other people's projects, across 48 repos), **16 open**, 40 closed (counted 2026-12-29)
 - 🦀 **RocketMQ (Rust)** — Fixed docs that named a `MappedFileFailure::OutOfBounds` variant which does not exist; merged into a ★1.6k repo
 - 🧩 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
 - 🧠 **Five languages upstream** — Rust (`rocketmq-rust`, `deslop-please`), Go (`arcane`, `olake-go`), TypeScript (`glassbeetle`, `jcode`), Python (`kolibri`, `headroom`), Move (`sui`)
@@ -166,7 +166,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
 - 🎨 **Lead Product Designer** — Shipping AI-powered products at Melico
-- 📚 **Repositories** — 109 public: 16 of my own and 93 forks I work out of
+- 📚 **Repositories** — 112 public: 16 of my own and 96 forks I work out of
 
 ---
 
@@ -185,7 +185,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 ---
 
 <details>
-<summary>📋 <strong>Repository Index</strong> (16 mine + 93 forks)</summary>
+<summary>📋 <strong>Repository Index</strong> (16 mine + 96 forks)</summary>
 
 My own repos:
 
@@ -206,8 +206,9 @@ My own repos:
 | 13 | [ForexRobot](https://github.com/WTFitsmemyself/ForexRobot) | MQL4 | Algo trading bot | Sep 2025 |
 | 14 | [TelegramBoT](https://github.com/WTFitsmemyself/TelegramBoT) | Shell | Telegram automation | Dec 2021 |
 | 15 | [KeiroMakerVPN](https://github.com/WTFitsmemyself/KeiroMakerVPN) | Shell | VPN connector | Aug 2021 |
+| 16 | [Melico](https://github.com/WTFitsmemyself/Melico) | HTML | Melico site | Dec 2026 |
 
-The other 91 are upstream repos I work out of — [sui](https://github.com/WTFitsmemyself/sui), [headroom](https://github.com/WTFitsmemyself/headroom), [bitcoin](https://github.com/WTFitsmemyself/bitcoin), [arcane](https://github.com/WTFitsmemyself/arcane), [Codewhale](https://github.com/WTFitsmemyself/Codewhale), [mini-swe-agent](https://github.com/WTFitsmemyself/mini-swe-agent), [glassbeetle](https://github.com/WTFitsmemyself/glassbeetle), [mobile-agent-testers](https://github.com/WTFitsmemyself/mobile-agent-testers) and friends.
+The other 96 are upstream repos I work out of — [sui](https://github.com/WTFitsmemyself/sui), [headroom](https://github.com/WTFitsmemyself/headroom), [bitcoin](https://github.com/WTFitsmemyself/bitcoin), [arcane](https://github.com/WTFitsmemyself/arcane), [Codewhale](https://github.com/WTFitsmemyself/Codewhale), [mini-swe-agent](https://github.com/WTFitsmemyself/mini-swe-agent), [glassbeetle](https://github.com/WTFitsmemyself/glassbeetle), [mobile-agent-testers](https://github.com/WTFitsmemyself/mobile-agent-testers) and friends.
 
 </details>
 
