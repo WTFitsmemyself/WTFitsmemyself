@@ -24,9 +24,9 @@
 
 ## 📊 GitHub Analytics
 
-| **128** PRs authored | **72** merged | **66** into other people's projects | **48** repos contributed to |
+| **135** PRs authored | **79** merged | **73** into other people's projects | **49** repos contributed to |
 |:--:|:--:|:--:|:--:|
-| **16** open upstream | **112** public repos | **16** of my own | **96** forks I work out of |
+| **16** open upstream | **114** public repos | **16** of my own | **98** forks I work out of |
 
 <!-- The github-readme-stats.vercel.app cards that used to sit here answer
      503 DEPLOYMENT_PAUSED, so they render as broken images. Uncomment once that
@@ -44,7 +44,7 @@
 
 ---
 
-## 🛠️ Tech Stack — *Derived from My 112 Public Repositories*
+## 🛠️ Tech Stack — *Derived from My 114 Public Repositories*
 
 ### 🧠 AI / ML / Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -105,14 +105,14 @@ Where the last few months actually went. Every row is a real PR you can open and
 | [**openriti-platform/website**](https://github.com/openriti-platform/website) ★ 12 | Unticking a category moved keyboard focus to search, because the empty category name `""` doubled as the "focus search" sentinel | [#1058](https://github.com/openriti-platform/website/pull/1058) | ✅ merged |
 | [**deterministic-machines/deslop-please**](https://github.com/deterministic-machines/deslop-please) ★ 2.1k | A source file that is not UTF-8 made the analyzer fail instead of reading it lossily | [#73](https://github.com/deterministic-machines/deslop-please/pull/73) | ✅ merged |
 | [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | The auth layer retried a failed token refresh with no back-off; it now backs off 5s → 5m, reports one Sentry event per streak, and signs out on a 4xx | [#703](https://github.com/sandbox-technologies/radius/pull/703) | ✅ merged |
-| [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) ★ 2.0k | A Claude read-back that started on a new line carried an empty piece into the next chunk | [#6715](https://github.com/vshulcz/deja-vu/pull/6715) | ✅ merged |
-| [**tradermonty/claude-trading-skills**](https://github.com/tradermonty/claude-trading-skills) ★ 11.3k | A new user could not tell which browser edition to start with, or the key-free path | [#1121](https://github.com/tradermonty/claude-trading-skills/pull/1121) | ✅ merged |
-| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 82k | The SDK's `SharedContext` grew past its entry bound under concurrent updates, so the cache evicted itself while a request read it | [#5197](https://github.com/headroomlabs-ai/headroom/pull/5197) | ✅ merged |
-| [**getarcaneapp/arcane**](https://github.com/getarcaneapp/arcane) ★ 11.3k | An invalid proxy action answered 403 instead of 400, hiding client mistakes as auth failures | [#5050](https://github.com/getarcaneapp/arcane/pull/5050) | ✅ merged |
+| [**vshulcz/deja-vu**](https://github.com/vshulcz/deja-vu) ★ 2.1k | A Claude read-back that started on a new line carried an empty piece into the next chunk | [#6715](https://github.com/vshulcz/deja-vu/pull/6715) | ✅ merged |
+| [**tradermonty/claude-trading-skills**](https://github.com/tradermonty/claude-trading-skills) ★ 11.5k | A new user could not tell which browser edition to start with, or the key-free path | [#1121](https://github.com/tradermonty/claude-trading-skills/pull/1121) | ✅ merged |
+| [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) ★ 82.8k | The SDK's `SharedContext` grew past its entry bound under concurrent updates, so the cache evicted itself while a request read it | [#5197](https://github.com/headroomlabs-ai/headroom/pull/5197) | ✅ merged |
+| [**getarcaneapp/arcane**](https://github.com/getarcaneapp/arcane) ★ 11.4k | An invalid proxy action answered 403 instead of 400, hiding client mistakes as auth failures | [#5050](https://github.com/getarcaneapp/arcane/pull/5050) | ✅ merged |
 | [**MystenLabs/sui**](https://github.com/MystenLabs/sui) ★ 7.8k | Move compiler ICE — a `break` in a `while` condition wasn't counted as a break of the enclosing loop, which left an empty CFG block and panicked the compiler | [#28788](https://github.com/MystenLabs/sui/pull/28788) | 🟢 open |
-| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 10.9k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
-| [**1jehuang/jcode**](https://github.com/1jehuang/jcode) ★ 24.1k | Voice input ignored the configured local dictation command and shelled out to the default one | [#2862](https://github.com/1jehuang/jcode/pull/2862) | 🟢 open |
-| [**ai-dynamo/snapshot**](https://github.com/ai-dynamo/snapshot) ★ 211 | The chart silently lowered `pageBroker.staging.sizeLimit` to fit a memory limit; it now warns in the release notes, naming the value configured and the one rendered | [#1525](https://github.com/ai-dynamo/snapshot/pull/1525) | ✅ merged |
+| [**SWE-agent/mini-swe-agent**](https://github.com/SWE-agent/mini-swe-agent) ★ 11.0k | Config lookup walked into directories and picked up the wrong file | [#1065](https://github.com/SWE-agent/mini-swe-agent/pull/1065) | 🟢 open |
+| [**1jehuang/jcode**](https://github.com/1jehuang/jcode) ★ 24.3k | Voice input ignored the configured local dictation command and shelled out to the default one | [#2862](https://github.com/1jehuang/jcode/pull/2862) | 🟢 open |
+| [**ai-dynamo/snapshot**](https://github.com/ai-dynamo/snapshot) ★ 213 | The chart silently lowered `pageBroker.staging.sizeLimit` to fit a memory limit; it now warns in the release notes, naming the value configured and the one rendered | [#1525](https://github.com/ai-dynamo/snapshot/pull/1525) | ✅ merged |
 | [**sandbox-technologies/radius**](https://github.com/sandbox-technologies/radius) ★ 87 | A project whose folder was moved or deleted failed with an obscure send error instead of saying the folder is gone | [#705](https://github.com/sandbox-technologies/radius/pull/705) | 🟢 open |
 | [**tradingstrategy-ai/web3-ethereum-defi**](https://github.com/tradingstrategy-ai/web3-ethereum-defi) ★ 836 | A filled GMX order reported the mark price when the indexer fell back to `orderById`, which carries no `executionPrice` | [#1904](https://github.com/tradingstrategy-ai/web3-ethereum-defi/pull/1904) | 🟢 open |
 
@@ -120,16 +120,16 @@ Where the last few months actually went. Every row is a real PR you can open and
 
 ## 📈 Impact
 
-Counted from the GitHub API on 2026-12-29. Not rounded up.
+Counted from the GitHub API on 2026-12-30. Not rounded up.
 
 | Metric | | |
 |--------|---|---|
-| **128** pull requests authored | 72 merged · 16 open · 40 closed |
-| **66** merged into other people's projects, across **48** repos | `radius` ×5 · `mpl` ×5 · `DockSec` ×4 · `glassbeetle` ×3 · `mobile-agent-testers` ×2 · `deslop-please` ×2 · `matcha` ×2 · `QuietFrame` ×2 · `carveout` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 30 more |
-| **16** open upstream right now | `astryx` · `clipy` · `ddev` · `deslop-please` · `go-dsa` · `jcode` · `kimchi` · `mcpfs` · `mini-swe-agent` · `olake-go` · `openworker` · `radius` · `solana-vigil` · `sui` · `talent` · `web3-ethereum-defi` |
+| **135** pull requests authored | 79 merged · 16 open · 40 closed |
+| **73** merged into other people's projects, across **49** repos | `mpl` ×11 · `radius` ×5 · `DockSec` ×4 · `glassbeetle` ×3 · `mobile-agent-testers` ×2 · `deslop-please` ×2 · `matcha` ×2 · `QuietFrame` ×2 · `carveout` ×2 · `rocketmq-rust` · `deja-vu` · `stigmer` · `arcane` · `headroom` · `kolibri` · `AI-Context-Companion` · `website` · plus 40 more |
+| **16** open upstream right now | `astryx` · `clipy` · `deslop-please` · `go-dsa` · `jcode` · `kimchi` · `mcpfs` · `mini-swe-agent` · `olake-go` · `openworker` · `radius` · `solana-vigil` · `sui` · `talent` · `testerkit` · `web3-ethereum-defi` |
 | Languages I ship fixes in upstream | **Rust** (`rocketmq-rust`, `deslop-please`) · **Go** (`arcane`, `olake-go`) · **TypeScript** (`glassbeetle`, `jcode`) · **Python** (`kolibri`, `headroom`, `deja-vu`) · **Move** (`sui`) |
 
-The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 88.7k)**, **headroom (★ 82.7k)** and **claude-trading-skills (★ 11.4k)**.
+The repos those PRs landed in run from a plugin with no stars up to **last30days-skill (★ 89.1k)**, **headroom (★ 82.8k)** and **claude-trading-skills (★ 11.5k)**.
 
 ---
 
@@ -157,7 +157,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 
 ## 🏅 Achievements & Highlights
 
-- 🟢 **Recent Open Source** — 128 PRs authored: **72 merged** (66 of them into other people's projects, across 48 repos), **16 open**, 40 closed (counted 2026-12-29)
+- 🟢 **Recent Open Source** — 135 PRs authored: **79 merged** (73 of them into other people's projects, across 49 repos), **16 open**, 40 closed (counted 2026-12-30)
 - 🦀 **RocketMQ (Rust)** — Fixed docs that named a `MappedFileFailure::OutOfBounds` variant which does not exist; merged into a ★1.6k repo
 - 🧩 **Move compiler (Sui)** — Fixed a compiler ICE where a `break` in a `while` condition wasn't counted as a break of the enclosing loop
 - 🧠 **Five languages upstream** — Rust (`rocketmq-rust`, `deslop-please`), Go (`arcane`, `olake-go`), TypeScript (`glassbeetle`, `jcode`), Python (`kolibri`, `headroom`), Move (`sui`)
@@ -166,7 +166,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 - 🐍 **100 Days of Python** — Completed daily coding challenge
 - 🤖 **AI/ML Practitioner** — Built end-to-end NLP pipelines from scratch
 - 🎨 **Lead Product Designer** — Shipping AI-powered products at Melico
-- 📚 **Repositories** — 112 public: 16 of my own and 96 forks I work out of
+- 📚 **Repositories** — 114 public: 16 of my own and 98 forks I work out of
 
 ---
 
@@ -185,7 +185,7 @@ Things I build for myself — AI/ML experiments, Python tooling, and a few odd o
 ---
 
 <details>
-<summary>📋 <strong>Repository Index</strong> (16 mine + 96 forks)</summary>
+<summary>📋 <strong>Repository Index</strong> (16 mine + 98 forks)</summary>
 
 My own repos:
 
@@ -208,12 +208,12 @@ My own repos:
 | 15 | [KeiroMakerVPN](https://github.com/WTFitsmemyself/KeiroMakerVPN) | Shell | VPN connector | Aug 2021 |
 | 16 | [Melico](https://github.com/WTFitsmemyself/Melico) | HTML | Melico site | Dec 2026 |
 
-The other 96 are upstream repos I work out of — [sui](https://github.com/WTFitsmemyself/sui), [headroom](https://github.com/WTFitsmemyself/headroom), [bitcoin](https://github.com/WTFitsmemyself/bitcoin), [arcane](https://github.com/WTFitsmemyself/arcane), [Codewhale](https://github.com/WTFitsmemyself/Codewhale), [mini-swe-agent](https://github.com/WTFitsmemyself/mini-swe-agent), [glassbeetle](https://github.com/WTFitsmemyself/glassbeetle), [mobile-agent-testers](https://github.com/WTFitsmemyself/mobile-agent-testers) and friends.
+The other 98 are upstream repos I work out of — [sui](https://github.com/WTFitsmemyself/sui), [headroom](https://github.com/WTFitsmemyself/headroom), [bitcoin](https://github.com/WTFitsmemyself/bitcoin), [arcane](https://github.com/WTFitsmemyself/arcane), [Codewhale](https://github.com/WTFitsmemyself/Codewhale), [mini-swe-agent](https://github.com/WTFitsmemyself/mini-swe-agent), [glassbeetle](https://github.com/WTFitsmemyself/glassbeetle), [mobile-agent-testers](https://github.com/WTFitsmemyself/mobile-agent-testers) and friends.
 
 </details>
 
 ---
 
 <!-- <div align="center">
-  <sub>💡 <em>This profile is auto-updated via GitHub Actions • Last refresh: 2026-12-28</em></sub>
+  <sub>💡 <em>This profile is auto-updated via GitHub Actions • Last refresh: 2026-12-30</em></sub>
 </div> -->
